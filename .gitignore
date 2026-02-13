@@ -1,0 +1,38 @@
+# Entorno virtual de Python
+Netflix/
+venv/
+env/
+ENV/
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Archivos de caché
+.cache/
+*.egg-info/
+dist/
+build/
+
+# IDE y editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Coverage y testing
+.coverage
+.pytest_cache/
+htmlcov/
